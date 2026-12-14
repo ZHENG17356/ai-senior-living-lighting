@@ -3,7 +3,9 @@
   --desktop-gutter: clamp(28px, 5vw, 72px);
   --desktop-content: 1120px;
   --desktop-gap: clamp(20px, 3vw, 44px);
-  --desktop-section: clamp(30px, 6svh, 70px);
+  --desktop-section: clamp(44px, 4.5vw, 72px);
+  --desktop-chapter-space: clamp(60px, 6.4vw, 96px);
+  --desktop-demo-inset: clamp(30px, 6svh, 70px);
 }
 
 [id] { scroll-margin-top: 86px; }
@@ -15,10 +17,10 @@
 
 .hero { height: 112svh; }
 .hero-sticky { min-height: 0; }
-.statement { padding-block: var(--desktop-section) 32px; }
+.statement { padding-block: var(--desktop-chapter-space) 32px; }
 .principles { padding-bottom: var(--desktop-section); }
 .principle-card { min-height: 0; }
-.project-bridge { padding-block: var(--desktop-section); }
+.project-bridge { padding-block: var(--desktop-chapter-space); }
 .project-bridge h2 { font-size: clamp(34px, 4.5vw, 58px); }
 .bridge-prelude { margin-block: 24px 14px; }
 .bridge-link { margin-top: 24px; }
@@ -53,7 +55,8 @@
 .project-chapters { gap: 10px; margin-top: 24px; }
 .project-chapters a { align-items: baseline; gap: 7px; padding-top: 10px; }
 
-.lighting-overview, .space-studies { padding-block: var(--desktop-section); }
+.lighting-overview { padding-block: var(--desktop-demo-inset) var(--desktop-chapter-space); }
+.space-studies { padding-block: var(--desktop-chapter-space) var(--desktop-section); }
 .project-section-heading, .space-study-heading {
   gap: var(--desktop-gap);
   margin-bottom: 20px;
@@ -100,7 +103,7 @@
 .plan-detail-link { min-height: 44px; align-items: center; padding: 0; }
 
 /* Keep the night comparison and walk close to the top of the space study. */
-.space-study { margin-top: var(--desktop-section); padding-bottom: var(--desktop-section); }
+.space-study { margin-top: var(--desktop-chapter-space); padding-bottom: var(--desktop-section); }
 #space-corridor { display: flex; flex-direction: column; }
 #space-corridor > .site-details, #space-corridor > .space-findings { order: 1; }
 #space-corridor > .outdoor-study-links { order: 2; }
@@ -126,6 +129,7 @@
   grid-template-rows: auto auto 1fr auto;
   align-items: start;
   gap: 10px clamp(14px, 2.6vw, 32px);
+  margin-block: clamp(40px, 4.7vw, 66px) 32px;
   padding: clamp(15px, 2.2vw, 26px);
 }
 
@@ -156,14 +160,14 @@
 .outdoor-study .space-findings > div + div { padding: 17px 0 0; border-left: 0; border-top: 1px solid #3332; }
 .outdoor-study .space-findings h4 { margin-bottom: 8px; }
 .outdoor-study .space-findings .eyebrow { margin-bottom: 8px; }
-.space-approaches { margin-top: var(--desktop-section); }
-.project-synthesis, .framework { padding-block: var(--desktop-section); }
+.space-approaches { margin-top: var(--desktop-chapter-space); }
+.project-synthesis, .framework { padding-block: var(--desktop-chapter-space); }
 .project-synthesis > h2, .framework-heading h2 { font-size: clamp(30px, 3.7vw, 48px); }
 .synthesis-grid { margin-top: 24px; }
 .synthesis-links { margin-top: 20px; }
 
 /* One scene stays beside the active controls while its lighting changes. */
-#timeline, #reactive-scene { padding-block: var(--desktop-section); }
+#timeline, #reactive-scene { padding-block: var(--desktop-demo-inset) var(--desktop-chapter-space); }
 #timeline .timeline-heading, #reactive-scene .timeline-heading {
   grid-template-columns: auto minmax(0, 1fr);
   gap: 24px;
