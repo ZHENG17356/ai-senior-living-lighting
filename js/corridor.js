@@ -4,6 +4,14 @@
   const corridor = document.querySelector('#space-corridor');
   if (!corridor) return;
 
+  const viewer = corridor.querySelector('#corridor-viewer');
+  const desktop = window.matchMedia('(min-width: 801px)');
+  viewer.addEventListener('toggle', () => {
+    if (viewer.open && desktop.matches && viewer.getBoundingClientRect().bottom > window.innerHeight) {
+      viewer.scrollIntoView({ block: 'start' });
+    }
+  });
+
   const modes = {
     day: ['DAY / 日中', '自然光を取り込み、壁面の明るさで居室入口と通路の位置を示します。'],
     standby: ['NIGHT STANDBY / 夜間待機', '人がいない間も、足元に控えめな暖色の光を残します。'],

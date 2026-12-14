@@ -232,6 +232,8 @@ button { -webkit-tap-highlight-color:transparent; }
   .project-chapters a { font-size:10px; display:block; line-height:1.8; }
   .project-chapters a span { display:block; margin-bottom:7px; }
   .lighting-overview { padding:60px 0; }
+  .lighting-overview > .section-shell { display:flex; flex-direction:column; }
+  .plan-space-tabs { order:1; }
   .project-section-heading,.space-study-heading { grid-template-columns:1fr; gap:23px; margin-bottom:30px; }
   .project-section-heading h2 { font-size:34px; }
   .project-section-heading > p { font-size:13px; }

@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/scenarios.css">
     <link rel="stylesheet" href="css/project.css">
     <link rel="stylesheet" href="css/corridor.css">
+    <link rel="stylesheet" href="css/desktop.css" media="(min-width: 801px)">
   </head>
   <body>
       <a class="skip-link" href="#main-content">
@@ -167,7 +168,10 @@
         <section class="lighting-overview" id="lighting-overview" aria-labelledby="overview-title" data-plan-mode="day" data-plan-space="corridor">
           <div class="section-shell">
             <div class="project-section-heading"><div><p class="eyebrow">01 / Lighting overview</p><h2 id="overview-title">まず、空間全体の<br>光のつながりを。</h2></div><p>日中と夜間を切り替え、光の役割を俯瞰する。気になる場所を選ぶと、各空間の検討ポイントをご覧いただけます。</p></div>
-            <div class="plan-topbar"><span class="plan-tag"><i></i> LIGHTING CONCEPT</span><div class="plan-mode-tabs" role="group" aria-label="全体照明の時間帯"><button type="button" data-plan-mode-button="day" aria-pressed="true">日中 <small>DAY</small></button><button type="button" data-plan-mode-button="night" aria-pressed="false">夜間 <small>NIGHT</small></button></div></div>
+            <div class="plan-space-tabs" role="group" aria-label="詳細を見る空間"><button type="button" data-space-button="corridor" aria-pressed="true">01 廊下</button><button type="button" data-space-button="lounge" aria-pressed="false">02 共用空間</button><button type="button" data-space-button="bedroom" aria-pressed="false">03 居室</button></div>
+            <div class="plan-topbar"><span class="plan-tag"><i></i> LIGHTING CONCEPT</span>
+              <div class="plan-mode-tabs" role="group" aria-label="全体照明の時間帯"><button type="button" data-plan-mode-button="day" aria-pressed="true">日中 <small>DAY</small></button><button type="button" data-plan-mode-button="night" aria-pressed="false">夜間 <small>NIGHT</small></button></div>
+            </div>
             <div class="plan-layout">
               <div class="plan-map-column">
                 <div class="plan-map plan-map--actual-layout">
@@ -263,7 +267,6 @@
                 <div class="plan-detail-copy" aria-live="polite"><p class="eyebrow" data-plan-number>01 / CORRIDOR</p><h3 data-plan-title>移動を、光でつなぐ。</h3><p data-plan-description>行き先がわかる低位の光と、空間の見通しを支える明るさを組み合わせます。</p><dl><div><dt>光の役割</dt><dd data-plan-role>連続する動線の誘導</dd></div><div><dt>日中の考え方</dt><dd data-plan-time>周囲との明るさの差に配慮</dd></div></dl><a class="plan-detail-link" data-plan-link href="#space-corridor">この空間の提案を見る <span aria-hidden="true">↘</span></a></div>
               </aside>
             </div>
-            <div class="plan-space-tabs" role="group" aria-label="詳細を見る空間"><button type="button" data-space-button="corridor" aria-pressed="true">01 廊下</button><button type="button" data-space-button="lounge" aria-pressed="false">02 共用空間</button><button type="button" data-space-button="bedroom" aria-pressed="false">03 居室</button></div>
           </div>
         </section>
 
@@ -297,27 +300,29 @@
         </figure>
       </div>
       <p class="corridor-comparison-note">B・Cは同じ視点のTwinmotion提案CGです。露出条件が異なるため、明るさの定量比較には用いません。</p>
-      <details class="study-details">
+      <details class="study-details corridor-viewer" id="corridor-viewer">
         <summary>日中・夜間の照明を切り替えて見る</summary>
         <div class="comparison-tabs" role="group" aria-label="廊下の比較画像"><button type="button" data-compare-view="before" aria-pressed="true">現状側</button><button type="button" data-compare-view="proposal" aria-pressed="false">照明提案（3場面）</button></div>
         <div class="comparison-images">
           <figure class="compare-image before-image"><div class="compare-photo"><img src="assets/images/site/corridor.jpg" alt="Many People 広島石内の廊下。天井のダウンライト、連続する居室入口と手すり。" width="1477" height="1108" loading="lazy"><span class="photo-corner">BEFORE / 現況写真</span></div><figcaption><span>ON SITE</span> 天井照明と居室入口が連続する廊下</figcaption></figure>
-          <figure class="compare-image proposal-image">
-            <div class="compare-photo corridor-render" data-corridor-render>
-              <div class="corridor-fallback" data-corridor-fallback aria-hidden="true"><span>LIGHTING STUDY</span></div>
-              <img data-corridor-image="day" src="assets/images/proposal/corridor-day-aligned.webp" width="1440" height="1080" alt="日中の廊下。窓の自然光と壁面・居室入口の見え方。" decoding="async" loading="lazy">
-              <img data-corridor-image="standby" src="assets/images/proposal/corridor-night-standby-aligned.webp" width="1440" height="1080" alt="夜間待機時の廊下。足元に控えめな暖色の光を残す。" decoding="async" loading="lazy" hidden>
-              <img data-corridor-image="active" src="assets/images/proposal/corridor-night-active-aligned.webp" width="1440" height="1080" alt="夜間の通過時。暖色の低位照明が移動経路を照らす。" decoding="async" loading="lazy" hidden>
-              <span class="photo-corner" data-corridor-corner>DAY / 日中</span>
-            </div>
-            <figcaption><span>DESIGN STUDY</span><span class="corridor-caption" data-corridor-caption>窓からの自然光で、入口と通路の位置を見分けやすく。</span></figcaption>
+          <div class="proposal-image">
+            <figure class="compare-image">
+              <div class="compare-photo corridor-render" data-corridor-render>
+                <div class="corridor-fallback" data-corridor-fallback aria-hidden="true"><span>LIGHTING STUDY</span></div>
+                <img data-corridor-image="day" src="assets/images/proposal/corridor-day-aligned.webp" width="1440" height="1080" alt="日中の廊下。窓の自然光と壁面・居室入口の見え方。" decoding="async" loading="lazy">
+                <img data-corridor-image="standby" src="assets/images/proposal/corridor-night-standby-aligned.webp" width="1440" height="1080" alt="夜間待機時の廊下。足元に控えめな暖色の光を残す。" decoding="async" loading="lazy" hidden>
+                <img data-corridor-image="active" src="assets/images/proposal/corridor-night-active-aligned.webp" width="1440" height="1080" alt="夜間の通過時。暖色の低位照明が移動経路を照らす。" decoding="async" loading="lazy" hidden>
+                <span class="photo-corner" data-corridor-corner>DAY / 日中</span>
+              </div>
+              <figcaption><span>DESIGN STUDY</span><span class="corridor-caption" data-corridor-caption>窓からの自然光で、入口と通路の位置を見分けやすく。</span></figcaption>
+            </figure>
             <div class="corridor-modes" role="group" aria-label="同じ視点で照明状態を比較">
               <button type="button" data-corridor-mode="day" aria-pressed="true">日中</button>
               <button type="button" data-corridor-mode="standby" aria-pressed="false">夜間・待機</button>
               <button type="button" data-corridor-mode="active" aria-pressed="false">夜間・通過</button>
             </div>
             <p class="corridor-comparison-note">提案CGは同じ視点で作成しています。夜間・待機と夜間・通過は露出条件が異なり、明るさの定量比較には用いません。</p>
-          </figure>
+          </div>
         </div>
       </details>
       <div class="site-details" aria-label="現況の補足写真"><figure><img src="assets/images/site/corridor-window.jpg" alt="窓側の廊下の現地写真" width="1477" height="1108" loading="lazy"><figcaption><strong>窓側の廊下</strong><span>窓からの自然光と動線のつながり。</span></figcaption></figure><figure><img src="assets/images/site/handrail.jpg" alt="手すりと壁面の現地写真" width="1477" height="1108" loading="lazy"><figcaption><strong>手すりと壁面</strong><span>手すりの位置を踏まえ、低位照明の配置を検討。</span></figcaption></figure></div>
@@ -344,27 +349,29 @@
             <button type="button" data-corridor-point="3" aria-label="03 共用空間" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false">03</button>
           </div>
         </div>
-        <ol class="corridor-step-buttons" aria-label="移動の順序">
-          <li><button type="button" data-corridor-point="1" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="true"><span>01</span>居室入口</button></li>
-          <li><button type="button" data-corridor-point="2" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false"><span>02</span>廊下の曲がり角</button></li>
-          <li><button type="button" data-corridor-point="3" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false"><span>03</span>共用空間</button></li>
-        </ol>
-        <div class="corridor-step-detail" id="corridor-step-detail" role="status" aria-atomic="true">
-          <p class="corridor-trigger" data-corridor-trigger>01 / 夜間待機 → 入口で検知</p>
-          <p class="corridor-step-text" data-corridor-detail>待機中は足元に弱い光を残します。入口で人の接近を検知すると、最初の区間がゆっくり明るくなる想定です。</p>
-        </div>
-        <ol class="corridor-fade" aria-label="共用空間に着いた後の照明変化">
-          <li>通過時の光</li>
-          <li>徐々に減光</li>
-          <li>足元の待機光</li>
-        </ol>
-        <figure class="corridor-step-preview" id="corridor-step-preview">
-          <div>
-            <img data-walk-frame="standby" src="assets/images/proposal/corridor-night-standby-aligned.webp" alt="夜間待機時の廊下。控えめな光を足元に残す提案。" width="1440" height="1080" loading="lazy" decoding="async">
-            <img data-walk-frame="active" src="assets/images/proposal/corridor-night-active-aligned.webp" alt="夜間通過時の廊下。進行方向を照らす提案。" width="1440" height="1080" loading="lazy" decoding="async" hidden>
+        <div class="corridor-walk-result">
+          <ol class="corridor-step-buttons" aria-label="移動の順序">
+            <li><button type="button" data-corridor-point="1" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="true"><span>01</span>居室入口</button></li>
+            <li><button type="button" data-corridor-point="2" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false"><span>02</span>廊下の曲がり角</button></li>
+            <li><button type="button" data-corridor-point="3" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false"><span>03</span>共用空間</button></li>
+          </ol>
+          <div class="corridor-step-detail" id="corridor-step-detail" role="status" aria-atomic="true">
+            <p class="corridor-trigger" data-corridor-trigger>01 / 夜間待機 → 入口で検知</p>
+            <p class="corridor-step-text" data-corridor-detail>待機中は足元に弱い光を残します。入口で人の接近を検知すると、最初の区間がゆっくり明るくなる想定です。</p>
           </div>
-          <figcaption><strong data-walk-caption>夜間待機</strong>｜同一視点の照明提案CG。露出条件は統一しておらず、明るさの定量比較・照度の実測を示すものではありません。</figcaption>
-        </figure>
+          <ol class="corridor-fade" aria-label="共用空間に着いた後の照明変化">
+            <li>通過時の光</li>
+            <li>徐々に減光</li>
+            <li>足元の待機光</li>
+          </ol>
+          <figure class="corridor-step-preview" id="corridor-step-preview">
+            <div>
+              <img data-walk-frame="standby" src="assets/images/proposal/corridor-night-standby-aligned.webp" alt="夜間待機時の廊下。控えめな光を足元に残す提案。" width="1440" height="1080" loading="lazy" decoding="async">
+              <img data-walk-frame="active" src="assets/images/proposal/corridor-night-active-aligned.webp" alt="夜間通過時の廊下。進行方向を照らす提案。" width="1440" height="1080" loading="lazy" decoding="async" hidden>
+            </div>
+            <figcaption><strong data-walk-caption>夜間待機</strong>｜同一視点の照明提案CG。露出条件は統一しておらず、明るさの定量比較・照度の実測を示すものではありません。</figcaption>
+          </figure>
+        </div>
         <figure class="corridor-courtyard" data-corridor-courtyard hidden>
           <img data-corridor-courtyard-photo data-src="assets/images/proposal/courtyard-view.webp" alt="廊下から窓越しに中庭を望む、別視点のTwinmotion提案イメージ。" width="1920" height="1080" decoding="async">
           <figcaption><span>ANOTHER VIEW</span> 別視点から見た中庭。三つの照明状態の比較とは別の提案イメージです。</figcaption>
