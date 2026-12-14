@@ -31,10 +31,11 @@
           <a href="#case-study">Many People</a>
           <a href="#space-studies">空間と提案</a>
           <a href="#timeline">光の体験</a>
+          <a href="#research-summary">設計のまとめ</a>
         </nav>
 
-        <a class="header-link" href="#case-study">
-          Project 01 <span aria-hidden="true">↗</span>
+        <a class="header-link" href="#corridor-light-walk">
+          夜の廊下を体験する <span aria-hidden="true">↘</span>
         </a>
       </header>
 
@@ -70,7 +71,10 @@
                 高齢者施設の暮らしに寄り添う、
                 <br>AI照明の体験デザイン。
               </p>
-              <a class="hero-project-link" href="#case-study">Many People の照明計画を見る <span aria-hidden="true">↘</span></a>
+              <div class="hero-actions">
+                <a class="hero-project-link" href="#corridor-light-walk">夜の廊下を体験する <span aria-hidden="true">↘</span></a>
+                <a class="hero-secondary-link" href="#case-study">Many People の照明計画を見る <span aria-hidden="true">↘</span></a>
+              </div>
             </div>
 
             <div class="scroll-cue" aria-hidden="true">
@@ -252,6 +256,7 @@
                 </div>
                 <div class="plan-legend"><span><i class="legend-ambient"></i>滞在の光</span><span><i class="legend-route"></i>動線の光</span><span><i class="legend-bed"></i>手元の光</span></div>
                 <p class="plan-caveat">1階平面図をもとに、廊下・居室・食堂などの位置関係を簡略化した模式図です。縮尺・寸法・居室番号は省略し、家具と照明は説明用に示しています。照度の実測値ではありません。</p>
+                <p class="plan-outdoor"><a href="#space-outdoor">中庭の照明提案を見る <span aria-hidden="true">↘</span></a></p>
               </div>
               <aside class="plan-detail" aria-label="選択した空間の照明計画">
                 <div class="plan-detail-image"><img data-plan-photo src="assets/images/site/corridor.jpg" alt="Many People 広島石内の廊下の現況写真" width="1477" height="1108" loading="lazy"><span data-plan-photo-label>現況写真 / 廊下</span></div>
@@ -264,35 +269,63 @@
 
         <section class="space-studies section-shell" id="space-studies" aria-labelledby="studies-title">
           <div class="project-section-heading"><div><p class="eyebrow">02 / Observe &amp; redesign</p><h2 id="studies-title">空間を読み、<br>光で応える。</h2></div><p>現地写真から、動線・居場所・光の位置を読み解く。現況の記録と照明提案を並べて紹介します。</p></div>
-          <p class="demo-notice"><span>制作途中のプレビュー</span> 現況写真は Many People 広島石内で撮影した実写です。廊下は同じ視点で三つの照明状態を比較できます。屋外休憩スペースは夜間の提案CGを掲載しています。共用空間・居室の提案CGは制作中です。写真から読み取れる構成と、今後の検証項目を分けて記載しています。</p>
+          <nav class="study-links" aria-label="空間別の照明提案">
+            <a href="#space-corridor">夜間の廊下 <span aria-hidden="true">↓</span></a>
+            <a href="#space-outdoor">中庭・屋外休憩スペース <span aria-hidden="true">↓</span></a>
+            <a href="#space-approaches">共用空間・居室 <span aria-hidden="true">↓</span></a>
+          </nav>
           <article class="space-study" id="space-corridor" data-comparison data-view="before" aria-labelledby="title-corridor">
       <div class="space-study-heading"><div><p class="eyebrow">01 / Corridor</p><h3 id="title-corridor">夜間の動線を、<br>足元の光でつなぐ。</h3></div><p>居室から共用空間へ。移動する人の視線と進行方向に沿って、光の連続性を考えます。</p></div>
-      <div class="comparison-tabs" role="group" aria-label="廊下の比較画像"><button type="button" data-compare-view="before" aria-pressed="true">現状側</button><button type="button" data-compare-view="proposal" aria-pressed="false">照明提案（3場面）</button></div>
-      <div class="comparison-images">
-        <figure class="compare-image before-image"><div class="compare-photo"><img src="assets/images/site/corridor.jpg" alt="Many People 広島石内の廊下。天井のダウンライト、連続する居室入口と手すり。" width="1477" height="1108" loading="lazy"><span class="photo-corner">BEFORE / 現況写真</span></div><figcaption><span>ON SITE</span> 天井照明と居室入口が連続する廊下</figcaption></figure>
-        <figure class="compare-image proposal-image">
-          <div class="compare-photo corridor-render" data-corridor-render>
-            <div class="corridor-fallback" data-corridor-fallback aria-hidden="true"><span>LIGHTING STUDY</span></div>
-            <img data-corridor-image="day" src="assets/images/proposal/corridor-day-aligned.webp" width="1440" height="1080" alt="日中の廊下。窓の自然光と壁面・居室入口の見え方。" decoding="async" loading="lazy">
-            <img data-corridor-image="standby" src="assets/images/proposal/corridor-night-standby-aligned.webp" width="1440" height="1080" alt="夜間待機時の廊下。足元に控えめな暖色の光を残す。" decoding="async" loading="lazy" hidden>
-            <img data-corridor-image="active" src="assets/images/proposal/corridor-night-active-aligned.webp" width="1440" height="1080" alt="夜間の通過時。暖色の低位照明が移動経路を照らす。" decoding="async" loading="lazy" hidden>
-            <span class="photo-corner" data-corridor-corner>DAY / 日中</span>
+      <div class="corridor-comparison" aria-label="現況と夜間の照明提案">
+        <figure class="compare-image before-image">
+          <div class="compare-photo">
+            <img src="assets/images/site/corridor.jpg" alt="天井照明、居室入口と手すりが連続する廊下の現況。" width="1477" height="1108" loading="lazy" decoding="async">
           </div>
-          <figcaption><span>DESIGN STUDY</span><span class="corridor-caption" data-corridor-caption>窓からの自然光で、入口と通路の位置を見分けやすく。</span></figcaption>
-          <div class="corridor-modes" role="group" aria-label="同じ視点で照明状態を比較">
-            <button type="button" data-corridor-mode="day" aria-pressed="true">日中</button>
-            <button type="button" data-corridor-mode="standby" aria-pressed="false">夜間・待機</button>
-            <button type="button" data-corridor-mode="active" aria-pressed="false">夜間・通過</button>
+          <figcaption><strong>A　現況 <small>現地写真</small></strong>天井照明・居室入口・手すりの位置を確認する。</figcaption>
+        </figure>
+        <figure class="compare-image">
+          <div class="compare-photo">
+            <img src="assets/images/proposal/corridor-night-standby-aligned.webp" alt="足元に控えめな暖色光を残す夜間待機時の廊下。" width="1440" height="1080" loading="lazy" decoding="async">
           </div>
-          <p class="corridor-comparison-note">現況写真に合わせて視点を調整し、同じカメラで三つの照明状態をレンダリングしました。照度の実測値ではありません。</p>
+          <figcaption><strong>B　夜間・待機 <small>提案CG</small></strong>人がいない間も足元の光を残す。</figcaption>
+        </figure>
+        <figure class="compare-image">
+          <div class="compare-photo">
+            <img src="assets/images/proposal/corridor-night-active-aligned.webp" alt="暖色の低位照明が進行方向を照らす夜間通過時の廊下。" width="1440" height="1080" loading="lazy" decoding="async">
+          </div>
+          <figcaption><strong>C　夜間・通過 <small>提案CG</small></strong>進む先を先に照らし、通過後は徐々に待機時の明るさへ戻す。</figcaption>
         </figure>
       </div>
+      <p class="corridor-comparison-note">B・Cは同じ視点のTwinmotion提案CGです。露出条件が異なるため、明るさの定量比較には用いません。</p>
+      <details class="study-details">
+        <summary>日中・夜間の照明を切り替えて見る</summary>
+        <div class="comparison-tabs" role="group" aria-label="廊下の比較画像"><button type="button" data-compare-view="before" aria-pressed="true">現状側</button><button type="button" data-compare-view="proposal" aria-pressed="false">照明提案（3場面）</button></div>
+        <div class="comparison-images">
+          <figure class="compare-image before-image"><div class="compare-photo"><img src="assets/images/site/corridor.jpg" alt="Many People 広島石内の廊下。天井のダウンライト、連続する居室入口と手すり。" width="1477" height="1108" loading="lazy"><span class="photo-corner">BEFORE / 現況写真</span></div><figcaption><span>ON SITE</span> 天井照明と居室入口が連続する廊下</figcaption></figure>
+          <figure class="compare-image proposal-image">
+            <div class="compare-photo corridor-render" data-corridor-render>
+              <div class="corridor-fallback" data-corridor-fallback aria-hidden="true"><span>LIGHTING STUDY</span></div>
+              <img data-corridor-image="day" src="assets/images/proposal/corridor-day-aligned.webp" width="1440" height="1080" alt="日中の廊下。窓の自然光と壁面・居室入口の見え方。" decoding="async" loading="lazy">
+              <img data-corridor-image="standby" src="assets/images/proposal/corridor-night-standby-aligned.webp" width="1440" height="1080" alt="夜間待機時の廊下。足元に控えめな暖色の光を残す。" decoding="async" loading="lazy" hidden>
+              <img data-corridor-image="active" src="assets/images/proposal/corridor-night-active-aligned.webp" width="1440" height="1080" alt="夜間の通過時。暖色の低位照明が移動経路を照らす。" decoding="async" loading="lazy" hidden>
+              <span class="photo-corner" data-corridor-corner>DAY / 日中</span>
+            </div>
+            <figcaption><span>DESIGN STUDY</span><span class="corridor-caption" data-corridor-caption>窓からの自然光で、入口と通路の位置を見分けやすく。</span></figcaption>
+            <div class="corridor-modes" role="group" aria-label="同じ視点で照明状態を比較">
+              <button type="button" data-corridor-mode="day" aria-pressed="true">日中</button>
+              <button type="button" data-corridor-mode="standby" aria-pressed="false">夜間・待機</button>
+              <button type="button" data-corridor-mode="active" aria-pressed="false">夜間・通過</button>
+            </div>
+            <p class="corridor-comparison-note">提案CGは同じ視点で作成しています。夜間・待機と夜間・通過は露出条件が異なり、明るさの定量比較には用いません。</p>
+          </figure>
+        </div>
+      </details>
       <div class="site-details" aria-label="現況の補足写真"><figure><img src="assets/images/site/corridor-window.jpg" alt="窓側の廊下の現地写真" width="1477" height="1108" loading="lazy"><figcaption><strong>窓側の廊下</strong><span>窓からの自然光と動線のつながり。</span></figcaption></figure><figure><img src="assets/images/site/handrail.jpg" alt="手すりと壁面の現地写真" width="1477" height="1108" loading="lazy"><figcaption><strong>手すりと壁面</strong><span>手すりの位置を踏まえ、低位照明の配置を検討。</span></figcaption></figure></div>
       <div class="space-findings"><div><p class="eyebrow">On-site record / 現況の記録</p><h4>写真から読み取ること</h4><ul><li>天井に沿って並ぶダウンライト</li><li>両側に連続する居室入口と手すり</li><li>窓側から入る自然光</li></ul><p class="field-check">夜間の足元の見え方・明暗差は、時間帯を変えた観察と照度測定で確認します。</p></div><div><p class="eyebrow">Design direction / 検討案</p><h4>低位照明 × センサ連動</h4><p>低位照明で進行方向を示し、通過後はゆっくり減光する。上方の明るさを抑えながら、動線に必要な光を残す構成を検討します。</p></div></div>
       <section class="corridor-interactive" id="corridor-light-walk" data-corridor-step-current="1" aria-labelledby="corridor-walk-title">
         <header class="corridor-walk-heading">
           <div><p class="eyebrow">Wayfinding / Corridor</p><h4 id="corridor-walk-title">歩く順に、光をたどる。</h4></div>
-          <p>図の番号を選ぶと、居室入口から共用空間へ向かうときの光の変化を確認できます。01〜03は移動の順序で、居室番号や全体図の番号とは異なります。</p>
+          <p>図の番号を選ぶと、居室入口から共用空間へ向かうときの光の変化を確認できます。01〜03は移動の順序です。上の比較画像はA〜Cで示しています。</p>
         </header>
         <div class="corridor-diagram">
           <svg class="corridor-map-fallback" viewBox="0 0 1000 560" aria-hidden="true">
@@ -331,6 +364,11 @@
           <img data-corridor-courtyard-photo data-src="assets/images/proposal/courtyard-view.webp" alt="廊下から窓越しに中庭を望む、別視点のTwinmotion提案イメージ。" width="1920" height="1080" decoding="async">
           <figcaption><span>ANOTHER VIEW</span> 別視点から見た中庭。三つの照明状態の比較とは別の提案イメージです。</figcaption>
         </figure>
+        <ol class="corridor-fade" aria-label="共用空間に着いた後の照明変化">
+          <li>通過時の光</li>
+          <li>徐々に減光</li>
+          <li>足元の待機光</li>
+        </ol>
         <div class="corridor-walk-footer">
           <p>概念シミュレーション／実機未接続<br>公開用に単純化した概略図（縮尺なし）。居室番号は表示しません。</p>
           <a href="assets/images/proposal/lighting-plan.svg" download data-corridor-download hidden>概略平面図を保存（SVG） <span aria-hidden="true">↓</span></a>
@@ -339,30 +377,9 @@
       <div class="outdoor-study-links"><a class="back-to-plan" href="#lighting-overview" data-return-space="corridor">全体図でこの場所を見る <span aria-hidden="true">↗</span></a>
         <a class="back-to-plan" href="#space-outdoor">屋外の休憩スペースを見る <span aria-hidden="true">↓</span></a></div>
     </article>
-<article class="space-study" id="space-lounge" data-comparison data-view="before" aria-labelledby="title-lounge">
-      <div class="space-study-heading"><div><p class="eyebrow">02 / Shared living</p><h3 id="title-lounge">集まる場所に、<br>心地よい光の層を。</h3></div><p>食事、会話、ひと休み。ひとつの場所に重なる行動を、面の明るさと居場所の光で支えます。</p></div>
-      <div class="comparison-tabs" role="group" aria-label="共用空間の比較画像"><button type="button" data-compare-view="before" aria-pressed="true">現状側</button><button type="button" data-compare-view="proposal" aria-pressed="false">3D提案（準備中）</button></div>
-      <div class="comparison-images">
-        <figure class="compare-image before-image"><div class="compare-photo photo-wide-detail"><img src="assets/images/site/shared-ceiling.jpg" alt="Many People 広島石内の共用空間の天井照明。元写真上部の人物を含まない範囲。" width="1477" height="488" loading="lazy"><span class="photo-corner">BEFORE / 現況写真</span></div><figcaption><span>ON SITE</span> 共用空間の天井照明・壁面（元写真上部を掲載）</figcaption></figure>
-        <figure class="compare-image proposal-image"><div class="compare-photo proposal-pending"><span class="pending-index">AFTER / LIGHTING PROPOSAL</span><div><span class="pending-symbol" aria-hidden="true">＋</span><h4>光の提案を、これから。</h4><p>3Dレンダリング制作中</p><small>同じ視点の改善案を掲載予定</small></div></div><figcaption><span>COMING NEXT</span> 改善後のCGは完成後に掲載します。</figcaption></figure>
-      </div>
-      <div class="space-findings"><div><p class="eyebrow">On-site record / 現況の記録</p><h4>写真から読み取ること</h4><ul><li>天井に配置された面発光の照明</li><li>窓・開口部から入る自然光</li><li>天井照明と壁面の位置関係</li></ul><p class="field-check">席ごとの明るさ、着座時のまぶしさ、昼光とのバランスを今後確認します。共用空間の全景写真は追加予定です。</p></div><div><p class="eyebrow">Design direction / 検討案</p><h4>間接照明 × 居場所の光</h4><p>天井・壁面のやわらかな光に、テーブルや座席まわりの光を重ねる。時間帯に合わせて空間の雰囲気を切り替える提案です。</p></div></div>
-      <a class="back-to-plan" href="#lighting-overview" data-return-space="lounge">全体図でこの場所を見る <span aria-hidden="true">↗</span></a>
-    </article>
-<article class="space-study" id="space-bedroom" data-comparison data-view="before" aria-labelledby="title-bedroom">
-      <div class="space-study-heading"><div><p class="eyebrow">03 / Room approach</p><h3 id="title-bedroom">休息を包み、<br>必要な場所に光を残す。</h3></div><p>居室入口と既存照明の記録から、休息と夜間移動をつなぐ光を考えます。室内全景やベッドまわりの記録は今後追加します。</p></div>
-      <div class="comparison-tabs" role="group" aria-label="居室の比較画像"><button type="button" data-compare-view="before" aria-pressed="true">現状側</button><button type="button" data-compare-view="proposal" aria-pressed="false">3D提案（準備中）</button></div>
-      <div class="comparison-images">
-        <figure class="compare-image before-image"><div class="compare-photo photo-portrait"><img src="assets/images/site/room-entrance.jpg" alt="Many People 広島石内の居室入口。ガラス引き戸、カーテンと手すり。居室全景ではありません。" width="1108" height="1477" loading="lazy"><span class="photo-corner">BEFORE / 現況写真</span></div><figcaption><span>ON SITE</span> 居室入口の現況。室内全景は今後追加予定。</figcaption></figure>
-        <figure class="compare-image proposal-image"><div class="compare-photo proposal-pending"><span class="pending-index">AFTER / LIGHTING PROPOSAL</span><div><span class="pending-symbol" aria-hidden="true">＋</span><h4>光の提案を、これから。</h4><p>3Dレンダリング制作中</p><small>同じ視点の改善案を掲載予定</small></div></div><figcaption><span>COMING NEXT</span> 改善後のCGは完成後に掲載します。</figcaption></figure>
-      </div>
-      <div class="site-details" aria-label="現況の補足写真"><figure><img src="assets/images/site/ceiling-light.jpg" alt="既存の天井照明の現地写真" width="1477" height="1108" loading="lazy"><figcaption><strong>既存の天井照明</strong><span>主照明の取り付け位置と発光面の記録。</span></figcaption></figure><figure><img src="assets/images/site/washbasin.jpg" alt="居室前の洗面スペースの現地写真" width="1108" height="1477" loading="lazy"><figcaption><strong>居室前の洗面スペース</strong><span>鏡・洗面台と隣接する入口の位置関係。</span></figcaption></figure><figure><img src="assets/images/site/wayfinding.jpg" alt="入口まわりのサインの現地写真" width="1108" height="1477" loading="lazy"><figcaption><strong>入口まわりのサイン</strong><span>扉・手すり・サインの視認性を考える記録。</span></figcaption></figure></div>
-      <div class="space-findings"><div><p class="eyebrow">On-site record / 現況の記録</p><h4>写真から読み取ること</h4><ul><li>ガラス引き戸とカーテンで区切られた入口</li><li>居室前の手すりと隣接する洗面スペース</li><li>天井に取り付けられた既存照明</li></ul><p class="field-check">ベッド配置と横になった時の光源の見え方は、居室全景の記録を追加して検証します。</p></div><div><p class="eyebrow">Design direction / 検討案</p><h4>手元の光 × 足元の光</h4><p>主照明を穏やかに落とし、手元と足元に暖かな光を残す。休息中と移動時を分け、必要な範囲へ応答する構成を検討します。</p></div></div>
-      <a class="back-to-plan" href="#lighting-overview" data-return-space="bedroom">全体図でこの場所を見る <span aria-hidden="true">↗</span></a>
-    </article>
           <article class="space-study outdoor-study" id="space-outdoor" aria-labelledby="title-outdoor">
             <div class="space-study-heading">
-              <div><p class="eyebrow">04 / Outdoor rest</p><h3 id="title-outdoor">歩いた先に、<br>腰を下ろせる場所を。</h3></div>
+              <div><p class="eyebrow">02 / Outdoor rest</p><h3 id="title-outdoor">歩いた先に、<br>腰を下ろせる場所を。</h3></div>
               <p>空に開いた中庭に、植栽を眺めながらひと休みできる場所を。通路とベンチの位置を、夜でも見分けやすくする照明を考えます。</p>
             </div>
             <figure class="compare-image outdoor-render">
@@ -376,8 +393,45 @@
               <div><p class="eyebrow">01 / Walking</p><h4>通路の先を見渡す</h4><p>壁面から広がる光で、足元と奥の出入口が見えるようにします。</p></div>
               <div><p class="eyebrow">02 / Resting</p><h4>ベンチで、ひと休み</h4><p>植栽をやわらかく照らし、ベンチから落ち着いて眺められる光を目指します。</p></div>
             </div>
-            <a class="back-to-plan" href="#space-corridor">廊下の照明提案へ戻る <span aria-hidden="true">↑</span></a>
+            <div class="outdoor-study-links">
+              <a class="back-to-plan" href="#lighting-overview">全体の照明計画を見る <span aria-hidden="true">↑</span></a>
+              <a class="back-to-plan" href="#space-approaches">共用空間と居室の照明方針を見る <span aria-hidden="true">↓</span></a>
+            </div>
           </article>
+
+          <section class="space-approaches" id="space-approaches" aria-labelledby="approaches-title">
+            <h3 id="approaches-title">共用空間と居室の照明方針</h3>
+            <div class="approach-grid">
+              <article class="approach-card" id="space-lounge" aria-labelledby="title-lounge">
+                <h4 id="title-lounge">共用空間</h4>
+                <p>壁面・天井への間接光に、食事や会話を支えるテーブルまわりの光を重ねる。</p>
+                <details class="study-details">
+                  <summary>現況写真と確認項目</summary>
+                  <figure>
+                    <img src="assets/images/site/shared-ceiling.jpg" alt="共用空間の天井照明と開口部。" width="1477" height="488" loading="lazy" decoding="async">
+                    <figcaption>現況写真・共用空間の天井と壁面</figcaption>
+                  </figure>
+                  <p>席ごとの明るさ、座ったときのまぶしさ、昼光とのバランスを確認する。</p>
+                </details>
+                <a class="back-to-plan" href="#lighting-overview" data-return-space="lounge">全体図で共用空間を見る <span aria-hidden="true">↑</span></a>
+              </article>
+              <article class="approach-card" id="space-bedroom" aria-labelledby="title-bedroom">
+                <h4 id="title-bedroom">居室</h4>
+                <p>休息時は主照明を抑え、手元と足元に暖かな光を残す。夜間の移動時は、通る範囲を照らす。</p>
+                <details class="study-details">
+                  <summary>現況写真と確認項目</summary>
+                  <div class="site-details">
+                    <figure><img src="assets/images/site/room-entrance.jpg" alt="ガラス引き戸と手すりのある居室入口。" width="1108" height="1477" loading="lazy" decoding="async"><figcaption>居室入口</figcaption></figure>
+                    <figure><img src="assets/images/site/ceiling-light.jpg" alt="既存の天井照明。" width="1477" height="1108" loading="lazy" decoding="async"><figcaption>既存の天井照明</figcaption></figure>
+                    <figure><img src="assets/images/site/washbasin.jpg" alt="居室入口に隣接する洗面スペース。" width="1108" height="1477" loading="lazy" decoding="async"><figcaption>居室前の洗面スペース</figcaption></figure>
+                    <figure><img src="assets/images/site/wayfinding.jpg" alt="扉と手すりに隣接する入口サイン。" width="1108" height="1477" loading="lazy" decoding="async"><figcaption>入口まわりのサイン</figcaption></figure>
+                  </div>
+                  <p>ベッドの位置を調べ、横になった目線から光源が見えるか確認する。</p>
+                </details>
+                <a class="back-to-plan" href="#lighting-overview" data-return-space="bedroom">全体図で居室を見る <span aria-hidden="true">↑</span></a>
+              </article>
+            </div>
+          </section>
         </section>
 
         <section class="project-synthesis section-shell" aria-labelledby="synthesis-title">
@@ -386,7 +440,7 @@
           <div class="synthesis-links"><a href="#lighting-overview">全体の照明計画に戻る ↑</a><a href="#timeline">一日の変化を体験する ↓</a></div>
         </section>
         <section class="timeline-section" id="timeline" aria-labelledby="timeline-title">
-          <div class="timeline-heading section-shell reveal">
+          <div class="timeline-heading section-shell">
             <div class="section-index light-index">
               <span>03</span>
               <p>Light Timeline</p>
@@ -395,13 +449,30 @@
               <p class="eyebrow dark-eyebrow">One day, four atmospheres</p>
               <h2 id="timeline-title">一日の光を、触って理解する。</h2>
               <p class="body-copy muted-copy">
-                AI照明の考え方を、専門知識がなくても伝わる形に。
-                時間を選ぶと、光の色・明るさ・役割が連動して変化します。
+                時間を選ぶと、光の色・明るさ・役割が変わります。
               </p>
             </div>
           </div>
 
-          <div class="timeline-experience section-shell reveal" data-timeline>
+          <div class="timeline-experience section-shell" data-timeline>
+            <div class="time-tabs" role="group" aria-label="時間帯を選択">
+              <button class="time-tab is-active" type="button" data-scene-button="morning" aria-pressed="true">
+                <span>07:00</span>
+                朝
+              </button>
+              <button class="time-tab" type="button" data-scene-button="day" aria-pressed="false">
+                <span>12:00</span>
+                昼
+              </button>
+              <button class="time-tab" type="button" data-scene-button="evening" aria-pressed="false">
+                <span>18:00</span>
+                夕
+              </button>
+              <button class="time-tab" type="button" data-scene-button="night" aria-pressed="false">
+                <span>23:30</span>
+                夜
+              </button>
+            </div>
             <div class="scene-stage" data-scene-stage data-scene="morning">
               <div class="room-ceiling" aria-hidden="true"></div>
               <div class="room-window" aria-hidden="true">
@@ -434,25 +505,6 @@
             </div>
 
             <div class="scene-controls">
-              <div class="time-tabs" role="group" aria-label="時間帯を選択">
-                <button class="time-tab is-active" type="button" data-scene-button="morning" aria-pressed="true">
-                  <span>07:00</span>
-                  朝
-                </button>
-                <button class="time-tab" type="button" data-scene-button="day" aria-pressed="false">
-                  <span>12:00</span>
-                  昼
-                </button>
-                <button class="time-tab" type="button" data-scene-button="evening" aria-pressed="false">
-                  <span>18:00</span>
-                  夕
-                </button>
-                <button class="time-tab" type="button" data-scene-button="night" aria-pressed="false">
-                  <span>23:30</span>
-                  夜
-                </button>
-              </div>
-
               <div class="scene-information" aria-live="polite">
                 <div class="scene-description">
                   <p class="micro-label">LIGHTING INTENT</p>
@@ -531,7 +583,7 @@
                 <small>ウェブで変化を可視化</small>
               </article>
             </div>
-            <div class="framework-example"><p class="eyebrow">Example / 夜間の移動</p><p>離床と暗さを検知 <span>→</span> 夜間の移動と判断 <span>→</span> 進む先の足元を点灯</p><small>現在は事前設定したルールを表す概念デモです。実際のAI判定・センサ接続は実装していません。</small></div>
+            <div class="framework-example"><p class="eyebrow">Example / 夜間の移動</p><p>離床と暗さを検知 <span>→</span> 夜間の移動と判断 <span>→</span> 進む先の足元を点灯</p><small>事前設定したルールによる概念デモです。実機接続・AI判定は未実装です。運用時は、センサが使えない場合も基本照明を維持し、職員が手動で切り替えられる設計を想定しています。</small></div>
           </div>
         </section>
 
@@ -581,32 +633,33 @@
                 <button type="button" class="time-tab" data-scenario-button="arrival" aria-pressed="false"><span>03 / ARRIVE</span>帰室</button>
               </div>
               <div class="scene-information" aria-live="polite">
-                <div class="scene-description"><p class="micro-label">LIGHTING RESPONSE</p><h3 data-story-title>進む先に、足元の光を。</h3><p data-story-caption>矢印は移動の方向。進む先が点灯し、通過した光はゆっくり消えます。</p></div>
+                <div class="scene-description"><p class="micro-label">LIGHTING RESPONSE</p><h3 data-story-title>進む先に、足元の光を。</h3><p data-story-caption>矢印は移動の方向。進む先を先に照らし、通過後は徐々に待機時の明るさへ戻します。</p></div>
               </div>
               <div class="reactive-actions"><button type="button" data-story-replay aria-label="選択中の場面をもう一度再生">↻ もう一度見る</button><p class="metric-note">矢印は動きの方向を示します。照明応答の概念イメージです。</p></div>
             </div>
           </div>
         </section>
 
-        <section class="communication section-shell" aria-labelledby="communication-title">
-          <div class="communication-panel reveal">
-            <div class="browser-visual" aria-hidden="true">
-              <div class="browser-bar"><i></i><i></i><i></i></div>
-              <div class="browser-light"><span></span></div>
-              <div class="browser-timeline"><i></i><i></i><i></i><i></i></div>
+        <section class="project-synthesis research-summary section-shell" id="research-summary" aria-labelledby="research-title">
+          <p class="eyebrow">Graduation research</p>
+          <h2 id="research-title">設計のまとめ</h2>
+          <div class="synthesis-grid">
+            <div>
+              <h3>時間帯の光に、行動への応答を重ねる</h3>
+              <p>時間帯で明るさ・色温度を変える基本の光に、人の動きに応じて必要な区間の光を重ねる。廊下では足元と進行方向、中庭では通路とベンチを見分けやすくする。</p>
             </div>
-            <div class="communication-copy">
-              <p class="eyebrow">Presentation, not control</p>
-              <h2 id="communication-title">見えない仕組みを、見える体験に。</h2>
-              <p>
-                このウェブサイトは照明を操作する制御画面ではなく、
-                時間軸とセンサ反応を直感的に説明するコミュニケーションツールです。
-                運営者、介護職員、家族が同じイメージを共有できることを目指します。
-              </p>
-              <a href="#timeline" class="text-link">
-                タイムラインをもう一度見る <span aria-hidden="true">↗</span>
-              </a>
+            <div>
+              <h3>制作の担当と成果</h3>
+              <p>本研究ではAIセンサの調査、照明計画、提案CG、ウェブの概念デモを担当。共同制作者は現地調査、空間計画、模型制作を担当。</p>
             </div>
+            <div>
+              <h3>次に確かめること</h3>
+              <p>足元の照度と視点ごとのまぶしさを確認し、入居者・職員が行き先や照明の変化を理解できるかを検証する。現地での照度測定、実機接続、利用者評価は未実施。</p>
+            </div>
+          </div>
+          <div class="synthesis-links">
+            <a href="#corridor-light-walk">夜間の廊下を体験する ↑</a>
+            <a href="#space-outdoor">中庭の照明提案を見る ↑</a>
           </div>
         </section>
 
@@ -627,8 +680,8 @@
         </a>
         <p>AI Lighting Integration &amp; Experience Design</p>
         <p>Graduation Research — 2026</p>
-        <div class="site-feedback" id="feedback" aria-label="制作状況とご意見">
-          <div><span class="feedback-status">WORK IN PROGRESS</span><p>このサイトは現在制作中です。不具合や改善のご提案がありましたら、お気軽にお知らせください。</p></div>
+        <div class="site-feedback" id="feedback" aria-label="作品についてのお問い合わせ">
+          <p>設計やデモについてのご意見をお寄せください。</p>
           <a href="mailto:zhengtian0308@gmail.com">ご意見・お問い合わせ <span>zhengtian0308@gmail.com ↗</span></a>
         </div>
         <details class="reference-credits"><summary>写真・図版について</summary><p>現況写真：制作者提供の Many People 広島石内の現地写真。共用空間の写真は人物を含まない上部をトリミングして掲載しています。</p><p>全体図・光の体験は概念説明用です。廊下の画像は照明提案イメージで、現況写真や照度の実測結果ではありません。</p></details>

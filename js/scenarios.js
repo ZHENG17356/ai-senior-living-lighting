@@ -4,7 +4,7 @@
   const find = (name) => display.querySelector('[data-' + name + ']');
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const scenes = {
-    nightwalk: { number: '01', name: '夜間の移動', title: '進む先に、足元の光を。', caption: '矢印は移動の方向。進む先が点灯し、通過した光はゆっくり消えます。' },
+    nightwalk: { number: '01', name: '夜間の移動', title: '進む先に、足元の光を。', caption: '矢印は移動の方向。進む先を先に照らし、通過後は徐々に待機時の明るさへ戻します。' },
     rest: { number: '02', name: '休息', title: 'くつろぐ場所に、暖かな光を。', caption: '部屋の明るさをゆっくり抑え、椅子のまわりに柔らかな光を残します。' },
     arrival: { number: '03', name: '帰室', title: '帰室を迎える、穏やかな明るさ。', caption: '矢印は室内へ向かう動き。部屋全体の光がゆっくり広がります。' },
   };
@@ -40,7 +40,7 @@
     opacity('bed-glow', bedside);
     lights.forEach((light, i) => {
       const value = selected === 'nightwalk'
-        ? between(t, i * .23, .15 + i * .23) * (1 - .9 * between(t, .45 + i * .2, .65 + i * .17))
+        ? .12 + .88 * between(t, i * .23, .15 + i * .23) * (1 - between(t, .45 + i * .2, .65 + i * .17))
         : 0;
       light.style.opacity = value.toFixed(3);
     });
