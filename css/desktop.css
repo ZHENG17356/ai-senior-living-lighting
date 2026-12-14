@@ -261,7 +261,9 @@
   letter-spacing: .005em;
   line-height: 1.34;
   text-wrap: balance;
+  word-break: auto-phrase;
 }
+#space-corridor .space-study-heading h3 br, #space-outdoor .space-study-heading h3 br { display: initial; }
 
 .statement .body-copy,
 .project-intro-copy > p,
@@ -279,7 +281,13 @@
 .project-intro-copy .project-lead { font-size: clamp(18px, 2vw, 24px); line-height: 1.53; }
 .lighting-overview .project-section-heading > p { font-size: 14px; line-height: 1.72; margin-bottom: 0; }
 .space-study-heading > p { margin-bottom: 0; }
-#framework { padding-block: clamp(36px, 7svh, 66px); }
+#framework {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding-block: clamp(28px, 5.6svh, 56px);
+}
+#framework > .section-index { align-self: start; }
+.framework-heading .eyebrow { margin-bottom: 8px; }
 .framework-heading .body-copy { margin-top: 20px; }
 .framework .logic-flow {
   grid-template-columns: repeat(3, minmax(0, 1fr) 12px) minmax(0, 1fr);
@@ -288,10 +296,18 @@
 }
 .framework .logic-flow article { min-height: 132px; padding: clamp(13px, 1.9vw, 22px); }
 .framework .flow-connector { display: block; width: 100%; margin: 0; }
-.framework .flow-icon { height: 64px; margin-block: 10px; }
+.framework .flow-icon { height: 56px; margin-block: 8px; }
 .framework .logic-flow h3 { font-size: clamp(15px, 1.65vw, 21px); letter-spacing: .012em; }
 .framework .logic-flow small { line-height: 1.6; letter-spacing: .02em; }
-.framework-example { margin-top: 20px; padding-top: 16px; }
+.framework-example {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: 6px var(--desktop-gap);
+  margin-top: 18px;
+  padding-top: 12px;
+}
+.framework-example .eyebrow { grid-column: 1 / -1; margin: 0; }
+.framework-example > p:not(.eyebrow) { margin: 0; font-size: 14px; line-height: 1.75; }
 .synthesis-grid h3 { line-height: 1.55; letter-spacing: .015em; }
 .corridor-comparison figcaption { line-height: 1.8; letter-spacing: .02em; }
 .corridor-walk-heading > p { max-width: 32em; letter-spacing: .02em; }
@@ -304,10 +320,6 @@
   .scene-metrics > div:not(:last-child) dt { margin-bottom: 2px; }
   .corridor-walk-heading { align-items: start; }
   .corridor-walk-heading > p { max-width: 27em; }
-}
-
-@media (max-width: 940px) {
-  #framework { grid-template-columns: 1fr; gap: 16px; }
 }
 
 @media (max-height: 700px) {
