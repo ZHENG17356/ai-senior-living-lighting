@@ -364,3 +364,9 @@ button { -webkit-tap-highlight-color:transparent; }
 .site-feedback a:hover span { color:#e4c28b; border-color:#e4c28b; }
 .site-feedback a:focus-visible { outline:2px solid #e4c28b; outline-offset:6px; }
 @media(max-width:800px) { .site-feedback { align-items:flex-start; flex-direction:column; gap:18px; } }
+
+/* Match hotspot centres to the first-floor schematic's 1040 × 600 viewBox. */
+.plan-map--actual-layout .floorplan-svg { padding:0; }
+.plan-map--actual-layout .hotspot-corridor { left:28.846154%; top:28.666667%; }
+.plan-map--actual-layout .hotspot-lounge { left:50.673077%; top:43.333333%; }
+.plan-map--actual-layout .hotspot-bedroom { left:80.769231%; top:19.333333%; }
