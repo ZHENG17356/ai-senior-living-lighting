@@ -292,7 +292,7 @@
       <section class="corridor-interactive" id="corridor-light-walk" data-corridor-step-current="1" aria-labelledby="corridor-walk-title">
         <header class="corridor-walk-heading">
           <div><p class="eyebrow">Wayfinding / Corridor</p><h4 id="corridor-walk-title">歩く順に、光をたどる。</h4></div>
-          <p>図の番号を選ぶと、居室入口から共用空間へ向かうときの光の変化を確認できます。</p>
+          <p>図の番号を選ぶと、居室入口から共用空間へ向かうときの光の変化を確認できます。01〜03は移動の順序で、居室番号や全体図の番号とは異なります。</p>
         </header>
         <div class="corridor-diagram">
           <svg class="corridor-map-fallback" viewBox="0 0 1000 560" aria-hidden="true">
@@ -306,20 +306,27 @@
             <path data-corridor-segment="3" d="M632 330Q650 330 650 312V233Q650 215 668 215H820"/>
           </svg>
           <div class="corridor-map-nodes" role="group" aria-label="廊下の照明が変わる三つの地点">
-            <button type="button" data-corridor-point="1" aria-label="01 居室入口" aria-controls="corridor-step-detail" aria-pressed="true">01</button>
-            <button type="button" data-corridor-point="2" aria-label="02 廊下の曲がり角" aria-controls="corridor-step-detail" aria-pressed="false">02</button>
-            <button type="button" data-corridor-point="3" aria-label="03 共用空間" aria-controls="corridor-step-detail" aria-pressed="false">03</button>
+            <button type="button" data-corridor-point="1" aria-label="01 居室入口" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="true">01</button>
+            <button type="button" data-corridor-point="2" aria-label="02 廊下の曲がり角" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false">02</button>
+            <button type="button" data-corridor-point="3" aria-label="03 共用空間" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false">03</button>
           </div>
         </div>
         <ol class="corridor-step-buttons" aria-label="移動の順序">
-          <li><button type="button" data-corridor-point="1" aria-controls="corridor-step-detail" aria-pressed="true"><span>01</span>居室入口</button></li>
-          <li><button type="button" data-corridor-point="2" aria-controls="corridor-step-detail" aria-pressed="false"><span>02</span>廊下の曲がり角</button></li>
-          <li><button type="button" data-corridor-point="3" aria-controls="corridor-step-detail" aria-pressed="false"><span>03</span>共用空間</button></li>
+          <li><button type="button" data-corridor-point="1" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="true"><span>01</span>居室入口</button></li>
+          <li><button type="button" data-corridor-point="2" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false"><span>02</span>廊下の曲がり角</button></li>
+          <li><button type="button" data-corridor-point="3" aria-controls="corridor-step-detail corridor-step-preview" aria-pressed="false"><span>03</span>共用空間</button></li>
         </ol>
         <div class="corridor-step-detail" id="corridor-step-detail" role="status" aria-atomic="true">
           <p class="corridor-trigger" data-corridor-trigger>01 / 夜間待機 → 入口で検知</p>
           <p class="corridor-step-text" data-corridor-detail>待機中は足元に弱い光を残します。入口で人の接近を検知すると、最初の区間がゆっくり明るくなる想定です。</p>
         </div>
+        <figure class="corridor-step-preview" id="corridor-step-preview">
+          <div>
+            <img data-walk-frame="standby" src="assets/images/proposal/corridor-night-standby-aligned.webp" alt="夜間待機時の廊下。控えめな光を足元に残す提案。" width="1440" height="1080" loading="lazy" decoding="async">
+            <img data-walk-frame="active" src="assets/images/proposal/corridor-night-active-aligned.webp" alt="夜間通過時の廊下。進行方向を照らす提案。" width="1440" height="1080" loading="lazy" decoding="async" hidden>
+          </div>
+          <figcaption><strong data-walk-caption>夜間待機</strong>｜同一視点の照明提案CG。露出条件は統一しておらず、明るさの定量比較・照度の実測を示すものではありません。</figcaption>
+        </figure>
         <figure class="corridor-courtyard" data-corridor-courtyard hidden>
           <img data-corridor-courtyard-photo data-src="assets/images/proposal/courtyard-view.webp" alt="廊下から窓越しに中庭を望む、別視点のTwinmotion提案イメージ。" width="1920" height="1080" decoding="async">
           <figcaption><span>ANOTHER VIEW</span> 別視点から見た中庭。三つの照明状態の比較とは別の提案イメージです。</figcaption>

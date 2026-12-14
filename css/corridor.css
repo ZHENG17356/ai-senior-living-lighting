@@ -48,3 +48,10 @@
 @media (max-width:560px) {
   .corridor-courtyard { grid-template-columns:minmax(0,1fr); gap:8px; }
 }
+
+/* Keep the synchronized image beside the route controls on every device. */
+.corridor-step-preview { margin:12px 0 0; max-width:36rem; }
+.corridor-step-preview > div { aspect-ratio:4 / 3; border-radius:6px; overflow:hidden; background:#202b2c; }
+.corridor-step-preview img { width:100%; height:100%; object-fit:contain; display:block; }
+.corridor-step-preview img[hidden] { display:none; }
+.corridor-step-preview figcaption { color:#51483b; font-size:12px; line-height:1.65; margin-top:6px; }

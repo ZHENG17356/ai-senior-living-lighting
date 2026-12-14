@@ -59,6 +59,9 @@
   courtyardPhoto.addEventListener('error', updateCourtyard);
   const trigger = walk.querySelector('[data-corridor-trigger]');
   const detail = walk.querySelector('[data-corridor-detail]');
+  const walkFrames = [...walk.querySelectorAll('[data-walk-frame]')];
+  const walkCaption = walk.querySelector('[data-walk-caption]');
+  const frameCaptions = { '1': '夜間待機', '2': '夜間通過', '3': '到着時のイメージ（夜間通過と同じCG）' };
   points.forEach(point => point.addEventListener('click', () => {
     const step = point.dataset.corridorPoint;
     walk.dataset.corridorStepCurrent = step;
@@ -68,7 +71,10 @@
     [trigger.textContent, detail.textContent] = steps[step];
     // Advance the synchronized night comparison but keep the visitor in the
     // current scroll position and don't change the mobile before/after tab.
-    setMode(step === '1' ? 'standby' : 'active');
+    const mode = step === '1' ? 'standby' : 'active';
+    walkFrames.forEach(frame => { frame.hidden = frame.dataset.walkFrame !== mode; });
+    walkCaption.textContent = frameCaptions[step];
+    setMode(mode);
   }));
 
   const plan = walk.querySelector('[data-corridor-plan]');
