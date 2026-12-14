@@ -370,3 +370,9 @@ button { -webkit-tap-highlight-color:transparent; }
 .plan-map--actual-layout .hotspot-corridor { left:28.846154%; top:28.666667%; }
 .plan-map--actual-layout .hotspot-lounge { left:50.673077%; top:43.333333%; }
 .plan-map--actual-layout .hotspot-bedroom { left:80.769231%; top:19.333333%; }
+
+/* Outdoor case study keeps the full 16:9 render in view. */
+.outdoor-render { margin:0; }
+.outdoor-render .compare-photo { aspect-ratio:16 / 9; background:#1c211b; }
+.outdoor-render .compare-photo img { object-fit:contain; }
+.outdoor-study-links { display:flex; align-items:center; flex-wrap:wrap; gap:2px 26px; }
