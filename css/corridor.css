@@ -55,6 +55,7 @@
 .corridor-step-preview img { width:100%; height:100%; object-fit:contain; display:block; }
 .corridor-step-preview img[hidden] { display:none; }
 .corridor-step-preview figcaption { color:#51483b; font-size:12px; line-height:1.65; margin-top:6px; }
+.chapter-next { display:none; }
 
 .corridor-comparison { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px 18px; }
 .corridor-comparison figcaption { display:block; padding:10px 0; font-size:13px; }
@@ -71,4 +72,11 @@
   .corridor-comparison { grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px 12px; }
   .corridor-comparison > :first-child { grid-column:1 / -1; }
   .corridor-comparison figcaption small { display:block; }
+}
+@media (max-width:800px) {
+  #space-corridor { display:flex; flex-direction:column; }
+  #space-corridor > .corridor-evidence { order:1; border:0; }
+  .corridor-evidence > summary { display:none; }
+  #space-corridor > .corridor-interactive { order:2; }
+  #space-corridor > .outdoor-study-links { order:3; }
 }

@@ -5,7 +5,14 @@
   if (!corridor) return;
 
   const viewer = corridor.querySelector('#corridor-viewer');
+  const evidence = corridor.querySelector('.corridor-evidence');
   const desktop = window.matchMedia('(min-width: 801px)');
+  if (evidence) {
+    const syncEvidence = () => { evidence.open = !desktop.matches; };
+    syncEvidence();
+    desktop.addEventListener('change', syncEvidence);
+  }
+
   viewer.addEventListener('toggle', () => {
     if (viewer.open && desktop.matches && viewer.getBoundingClientRect().bottom > window.innerHeight) {
       viewer.scrollIntoView({ block: 'start' });

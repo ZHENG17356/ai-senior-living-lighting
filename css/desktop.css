@@ -6,9 +6,12 @@
   --desktop-section: clamp(44px, 4.5vw, 72px);
   --desktop-chapter-space: clamp(60px, 6.4vw, 96px);
   --desktop-demo-inset: clamp(30px, 6svh, 70px);
+  --desktop-header-clearance: 86px;
+  --desktop-chapter-height: calc(100svh - var(--desktop-header-clearance));
+  --desktop-prose-measure: 30em;
 }
 
-[id] { scroll-margin-top: 86px; }
+[id] { scroll-margin-top: var(--desktop-header-clearance); }
 
 .section-shell {
   width: min(calc(100% - 2 * var(--desktop-gutter)), var(--desktop-content));
@@ -20,6 +23,8 @@
 .statement { padding-block: var(--desktop-chapter-space) 32px; }
 .principles { padding-bottom: var(--desktop-section); }
 .principle-card { min-height: 0; }
+.principle-card h3 { letter-spacing: .012em; line-height: 1.45; }
+.principle-card > p:last-child { font-size: 14px; line-height: 1.85; letter-spacing: .025em; }
 .project-bridge { padding-block: var(--desktop-chapter-space); }
 .project-bridge h2 { font-size: clamp(34px, 4.5vw, 58px); }
 .bridge-prelude { margin-block: 24px 14px; }
@@ -105,10 +110,6 @@
 /* Keep the night comparison and walk close to the top of the space study. */
 .space-study { margin-top: var(--desktop-chapter-space); padding-bottom: var(--desktop-section); }
 #space-corridor { display: flex; flex-direction: column; }
-#space-corridor > .site-details, #space-corridor > .space-findings { order: 1; }
-#space-corridor > .outdoor-study-links { order: 2; }
-.corridor-comparison { width: min(100%, 122svh); margin-inline: auto; }
-.corridor-comparison + .corridor-comparison-note { align-self: center; }
 .corridor-viewer .comparison-images { gap: 12px 18px; align-items: start; }
 .corridor-viewer .proposal-image {
   display: grid;
@@ -215,9 +216,100 @@
 
 .closing { min-height: 48svh; }
 
+/* Give each main topic a viewport-sized frame without trapping the scroll. */
+:is(#case-study, #lighting-overview, #space-outdoor, #timeline, #framework, #reactive-scene, .project-synthesis, .corridor-overview) {
+  min-block-size: var(--desktop-chapter-height);
+}
+
+.project-synthesis, .corridor-overview { display: flex; flex-direction: column; justify-content: center; }
+.outdoor-study, #framework { align-content: center; }
+.corridor-overview {
+  width: min(100%, 122svh);
+  margin-inline: auto;
+  padding-block: clamp(8px, 2svh, 24px);
+}
+
+#space-corridor > .corridor-evidence { margin-top: 4px; }
+.corridor-evidence > summary { letter-spacing: .025em; }
+.corridor-evidence .site-details { margin-bottom: 14px; }
+
+.chapter-next {
+  display: flex;
+  justify-content: flex-end;
+  margin-block: clamp(12px, 2.3svh, 24px) 0;
+}
+.chapter-next a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding-inline: 2px;
+  color: #705e42;
+  font-size: 13px;
+  letter-spacing: .025em;
+  border-bottom: 1px solid currentColor;
+}
+.timeline-section .chapter-next a { color: #ead6b5; }
+.chapter-next a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.chapter-next a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.hero-copy h1 { letter-spacing: -.025em; }
+.project-title-row h2 { letter-spacing: -.022em; line-height: 1.08; }
+.project-title-row h2 span { letter-spacing: .015em; }
+.closing-copy h2 { letter-spacing: -.026em; }
+:is(.statement h2, .project-bridge h2, .project-section-heading h2, .space-study-heading h3, .space-approaches > h3, .timeline-heading h2, .framework-heading h2, .project-synthesis > h2, .corridor-walk-heading h4) {
+  letter-spacing: .005em;
+  line-height: 1.34;
+  text-wrap: balance;
+}
+
+.statement .body-copy,
+.project-intro-copy > p,
+.project-section-heading > p,
+.space-study-heading > p,
+.framework-heading .body-copy,
+.space-findings > div > p:last-child,
+.approach-card p,
+.synthesis-grid p {
+  max-inline-size: var(--desktop-prose-measure);
+  font-size: 15px;
+  line-height: 1.88;
+  letter-spacing: .025em;
+}
+.project-intro-copy .project-lead { font-size: clamp(18px, 2vw, 24px); line-height: 1.53; }
+.lighting-overview .project-section-heading > p { font-size: 14px; line-height: 1.72; margin-bottom: 0; }
+.space-study-heading > p { margin-bottom: 0; }
+#framework { padding-block: clamp(36px, 7svh, 66px); }
+.framework-heading .body-copy { margin-top: 20px; }
+.framework .logic-flow {
+  grid-template-columns: repeat(3, minmax(0, 1fr) 12px) minmax(0, 1fr);
+  gap: clamp(6px, 1vw, 12px);
+  margin-top: clamp(24px, 4svh, 40px);
+}
+.framework .logic-flow article { min-height: 132px; padding: clamp(13px, 1.9vw, 22px); }
+.framework .flow-connector { display: block; width: 100%; margin: 0; }
+.framework .flow-icon { height: 64px; margin-block: 10px; }
+.framework .logic-flow h3 { font-size: clamp(15px, 1.65vw, 21px); letter-spacing: .012em; }
+.framework .logic-flow small { line-height: 1.6; letter-spacing: .02em; }
+.framework-example { margin-top: 20px; padding-top: 16px; }
+.synthesis-grid h3 { line-height: 1.55; letter-spacing: .015em; }
+.corridor-comparison figcaption { line-height: 1.8; letter-spacing: .02em; }
+.corridor-walk-heading > p { max-width: 32em; letter-spacing: .02em; }
+.corridor-step-text, .timeline-experience .scene-description > p:last-child { letter-spacing: .02em; }
+.timeline-experience .scene-description h3 { line-height: 1.35; letter-spacing: .005em; }
+#timeline .timeline-heading .body-copy, #reactive-scene .timeline-heading .body-copy { letter-spacing: .03em; }
+
 @media (max-width: 1000px) {
   .scene-metrics > div:not(:last-child) { display: block; }
   .scene-metrics > div:not(:last-child) dt { margin-bottom: 2px; }
   .corridor-walk-heading { align-items: start; }
-  .corridor-walk-heading > p { max-width: 37ch; }
+  .corridor-walk-heading > p { max-width: 27em; }
+}
+
+@media (max-width: 940px) {
+  #framework { grid-template-columns: 1fr; gap: 16px; }
+}
+
+@media (max-height: 700px) {
+  .corridor-step-preview > div { height: clamp(146px, 27svh, 189px); }
 }

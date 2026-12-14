@@ -278,6 +278,7 @@
             <a href="#space-approaches">共用空間・居室 <span aria-hidden="true">↓</span></a>
           </nav>
           <article class="space-study" id="space-corridor" data-comparison data-view="before" aria-labelledby="title-corridor">
+      <div class="corridor-overview">
       <div class="space-study-heading"><div><p class="eyebrow">01 / Corridor</p><h3 id="title-corridor">夜間の動線を、<br>足元の光でつなぐ。</h3></div><p>居室から共用空間へ。移動する人の視線と進行方向に沿って、光の連続性を考えます。</p></div>
       <div class="corridor-comparison" aria-label="現況と夜間の照明提案">
         <figure class="compare-image before-image">
@@ -325,8 +326,8 @@
           </div>
         </div>
       </details>
-      <div class="site-details" aria-label="現況の補足写真"><figure><img src="assets/images/site/corridor-window.jpg" alt="窓側の廊下の現地写真" width="1477" height="1108" loading="lazy"><figcaption><strong>窓側の廊下</strong><span>窓からの自然光と動線のつながり。</span></figcaption></figure><figure><img src="assets/images/site/handrail.jpg" alt="手すりと壁面の現地写真" width="1477" height="1108" loading="lazy"><figcaption><strong>手すりと壁面</strong><span>手すりの位置を踏まえ、低位照明の配置を検討。</span></figcaption></figure></div>
-      <div class="space-findings"><div><p class="eyebrow">On-site record / 現況の記録</p><h4>写真から読み取ること</h4><ul><li>天井に沿って並ぶダウンライト</li><li>両側に連続する居室入口と手すり</li><li>窓側から入る自然光</li></ul><p class="field-check">夜間の足元の見え方・明暗差は、時間帯を変えた観察と照度測定で確認します。</p></div><div><p class="eyebrow">Design direction / 検討案</p><h4>低位照明 × センサ連動</h4><p>低位照明で進行方向を示し、通過後はゆっくり減光する。上方の明るさを抑えながら、動線に必要な光を残す構成を検討します。</p></div></div>
+      <p class="chapter-next"><a href="#corridor-light-walk">夜間の動線を体験する <span aria-hidden="true">↓</span></a></p>
+      </div>
       <section class="corridor-interactive" id="corridor-light-walk" data-corridor-step-current="1" aria-labelledby="corridor-walk-title">
         <header class="corridor-walk-heading">
           <div><p class="eyebrow">Wayfinding / Corridor</p><h4 id="corridor-walk-title">歩く順に、光をたどる。</h4></div>
@@ -381,6 +382,32 @@
           <a href="assets/images/proposal/lighting-plan.svg" download data-corridor-download hidden>概略平面図を保存（SVG） <span aria-hidden="true">↓</span></a>
         </div>
       </section>
+      <details class="study-details corridor-evidence" open>
+        <summary>現況写真と照明計画の根拠を見る</summary>
+        <div class="site-details" aria-label="現況の補足写真">
+          <figure>
+            <img src="assets/images/site/corridor-window.jpg" alt="窓側の廊下の現地写真" width="1477" height="1108" loading="lazy">
+            <figcaption><strong>窓側の廊下</strong><span>窓からの自然光と動線のつながり。</span></figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/site/handrail.jpg" alt="手すりと壁面の現地写真" width="1477" height="1108" loading="lazy">
+            <figcaption><strong>手すりと壁面</strong><span>手すりの位置を踏まえ、低位照明の配置を検討。</span></figcaption>
+          </figure>
+        </div>
+        <div class="space-findings">
+          <div>
+            <p class="eyebrow">On-site record / 現況の記録</p>
+            <h4>写真から読み取ること</h4>
+            <ul><li>天井に沿って並ぶダウンライト</li><li>両側に連続する居室入口と手すり</li><li>窓側から入る自然光</li></ul>
+            <p class="field-check">夜間の足元の見え方・明暗差は、時間帯を変えた観察と照度測定で確認します。</p>
+          </div>
+          <div>
+            <p class="eyebrow">Design direction / 検討案</p>
+            <h4>低位照明 × センサ連動</h4>
+            <p>低位照明で進行方向を示し、通過後はゆっくり減光する。上方の明るさを抑えながら、動線に必要な光を残す構成を検討します。</p>
+          </div>
+        </div>
+      </details>
       <div class="outdoor-study-links"><a class="back-to-plan" href="#lighting-overview" data-return-space="corridor">全体図でこの場所を見る <span aria-hidden="true">↗</span></a>
         <a class="back-to-plan" href="#space-outdoor">屋外の休憩スペースを見る <span aria-hidden="true">↓</span></a></div>
     </article>
@@ -539,6 +566,7 @@
               </div>
             </div>
           </div>
+          <p class="chapter-next section-shell"><a href="#framework">センサ連動の仕組みを見る <span aria-hidden="true">↓</span></a></p>
         </section>
 
         <section class="framework section-shell" id="framework" aria-labelledby="framework-title">
@@ -591,6 +619,7 @@
               </article>
             </div>
             <div class="framework-example"><p class="eyebrow">Example / 夜間の移動</p><p>離床と暗さを検知 <span>→</span> 夜間の移動と判断 <span>→</span> 進む先の足元を点灯</p><small>事前設定したルールによる概念デモです。実機接続・AI判定は未実装です。運用時は、センサが使えない場合も基本照明を維持し、職員が手動で切り替えられる設計を想定しています。</small></div>
+            <p class="chapter-next"><a href="#reactive-scene">場面ごとの光を体験する <span aria-hidden="true">↓</span></a></p>
           </div>
         </section>
 
@@ -645,6 +674,7 @@
               <div class="reactive-actions"><button type="button" data-story-replay aria-label="選択中の場面をもう一度再生">↻ もう一度見る</button><p class="metric-note">矢印は動きの方向を示します。照明応答の概念イメージです。</p></div>
             </div>
           </div>
+          <p class="chapter-next section-shell"><a href="#research-summary">設計のまとめを見る <span aria-hidden="true">↓</span></a></p>
         </section>
 
         <section class="project-synthesis research-summary section-shell" id="research-summary" aria-labelledby="research-title">
