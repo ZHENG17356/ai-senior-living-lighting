@@ -1979,10 +1979,6 @@ button {
     bottom: 16vh;
   }
 
-  .hero-description br {
-    display: none;
-  }
-
   .statement h2,
   .timeline-heading h2,
   .framework-heading h2,
