@@ -14,8 +14,6 @@ button { -webkit-tap-highlight-color:transparent; }
 .hero-secondary-link { display:inline-flex; align-items:center; gap:8px; min-height:44px; color:#c4c7c6; font-size:12px; }
 .hero-secondary-link:hover { text-decoration:underline; }
 .header-link { white-space:nowrap; }
-.lamp-glow { opacity:calc(.32 + var(--hero-progress) * .5); }
-.lamp-cone { opacity:calc(.2 + var(--hero-progress) * .3); }
 .scroll-cue { color:#a5aaab; }
 .statement { padding-top:110px; padding-bottom:75px; }
 .statement h2 { font-size:clamp(36px,4.6vw,66px); }
@@ -200,8 +198,6 @@ button { -webkit-tap-highlight-color:transparent; }
   .hero-copy { top:auto; bottom:15%; width:auto; transform:none; }
   .hero-copy h1 { font-size:clamp(62px,14vw,100px); }
   .hero-description { font-size:15px; margin-top:23px; }
-  .luminaire { left:78%; top:-7vh; }
-  .lamp-cone { opacity:.24; }
   .hero-project-link { font-size:12px; margin-top:15px; }
   .hero-copy .eyebrow { font-size:10px; }
   .scroll-cue { display:none; }
